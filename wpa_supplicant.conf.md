@@ -1,6 +1,9 @@
 
-1. Create `wpa_supplicant.conf` in the `/boot/` directory  ( `sudo nano wpa_supplicant.conf` )
-2. Past the text below into the file:
+1. Create `wpa_supplicant.conf` in the `/boot/` directory using this command:
+
+  `sudo nano wpa_supplicant.conf`
+
+2. Past this text below into the file and fill out the Country Code, SSID & PSK:
 
 ```
 country=US
