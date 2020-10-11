@@ -77,3 +77,9 @@ input_y_btn = "3"
 input_left_axis = "-0"
 input_state_slot_decrease_axis = "-0"
 ```
+
+# Prevent "Welcome - No Gamepad Detected" on boot-up
+
+You just need to configure a keyboard as a gamepad once. 
+Then it seems to stop asking you on boot-up.
+
