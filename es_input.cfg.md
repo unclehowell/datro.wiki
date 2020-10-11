@@ -1,4 +1,4 @@
-<inputConfig type="keyboard" deviceName="Keyboard" deviceGUID="-1" deviceNbAxes="0" deviceNbHats="0" deviceNbButtons="120">
+`<inputConfig type="keyboard" deviceName="Keyboard" deviceGUID="-1" deviceNbAxes="0" deviceNbHats="0" deviceNbButtons="120">
 		<input name="a" type="key" id="115" value="1" code="168" />
 		<input name="b" type="key" id="97" value="1" code="168" />
 		<input name="down" type="key" id="1073741905" value="1" code="168" />
@@ -24,4 +24,4 @@
 		<input name="start" type="button" id="7" value="1" code="315" />
 		<input name="up" type="axis" id="1" value="-1" code="1" />
 		<input name="x" type="button" id="2" value="1" code="307" />
-		<input name="y" type="button" id="3" value="1" code="308" />
+		<input name="y" type="button" id="3" value="1" code="308" />`
