@@ -51,7 +51,8 @@ sudo pm2 save
 ```
 
 
-# EmulationStation Controller Config in /opt/retropie/configs/all/retroarch-joypads/Virtualgamepad.cfg
+# EmulationStation Controller Config
+(in `/opt/retropie/configs/all/retroarch-joypads/Virtualgamepad.cfg`)
 
 ```
 input_device = "Virtual gamepad"
