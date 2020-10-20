@@ -84,3 +84,12 @@ input_state_slot_decrease_axis = "-0"
 You just need to configure a keyboard as a gamepad once. 
 Then it seems to stop asking you on boot-up.
 
+# Troubleshooting
+
+## npm audit fix
+
+Running this command can actually cause the gamepad not to run. So don't run it when it suggests, not unless `sudo node main.js` fails. 
+
+## other errors
+
+Most other errors are solved by simply removing the `node_modules` directory and performing `sudo npm install` again.
