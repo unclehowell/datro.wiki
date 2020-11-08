@@ -14,5 +14,4 @@ Get the GUI and place it onto your webserver e.g. /var/www/html/
 
 1. visit `http://hostname/`
 
-2. Lookup the documentation for each application for installation instructions for the application,
-which can all be accessed via the GUI's search splashpage. 
+2. For installation instructions for the application, search for the corresponding documentation using the search tool. 
