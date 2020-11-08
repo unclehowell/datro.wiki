@@ -9,7 +9,7 @@ Get the GUI and place it onto your webserver e.g. /var/www/html/
 `cd /var/www/html`
 `svn co --depth files https://github.com/unclehowell/datro/branches/gh-pages/static/gui/`
 
-# Manually install the applications
+visit `http://hostname/`
 
-Each application has documentation containing the installation process,
-which can all be accessed via the GUI. 
+Lookup the documentation for each application for installation instructions for the application,
+which can all be accessed via the GUI's search splashpage. 
