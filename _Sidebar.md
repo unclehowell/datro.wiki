@@ -3,8 +3,7 @@
 Wiki
 ======
 
-- [[Home]]
-- [Introduction](https://github.com/unclehowell/datro/wiki/)
+- [Home]]
 
 ### [HotspotBnB](https://github.com/unclehowell/datro/wiki/)
 - [Introduction](https://github.com/unclehowell/datro/wiki/)
@@ -30,15 +29,11 @@ Wiki
 - [Introduction](https://github.com/unclehowell/datro/wiki/)
 - [Get Started](https://github.com/unclehowell/datro/wiki/)
 
-### [DAS](https://github.com/unclehowell/datro/wiki/)
-- [Introduction](https://github.com/unclehowell/datro/wiki/)
-- [Get Started](https://github.com/unclehowell/datro/wiki/)
-
-### [DATRO](https://github.com/unclehowell/datro/wiki/)
-- [Introduction](https://github.com/unclehowell/datro/wiki/)
-- [Get Started](https://github.com/unclehowell/datro/wiki/)
-
 ### [To-Go USB](https://github.com/unclehowell/datro/wiki/)
+- [Introduction](https://github.com/unclehowell/datro/wiki/)
+- [Get Started](https://github.com/unclehowell/datro/wiki/)
+
+### [DAS](https://github.com/unclehowell/datro/wiki/)
 - [Introduction](https://github.com/unclehowell/datro/wiki/)
 - [Get Started](https://github.com/unclehowell/datro/wiki/)
 
@@ -47,8 +42,8 @@ Wiki
 - [Get Started](https://github.com/unclehowell/datro/wiki/)
 
 
-DATRO Library
-===============
+Document Library
+=================
 
 ### [Library](https://datro.xyz/static/library/)
 * [Consortium - Campuses   > CaseStudy  - Campus1](https://)
