@@ -3,7 +3,7 @@
 Wiki
 ======
 
-- [[Home]]
+- [Home](https://github.com/unclehowell/datro/wiki/DATRO-%7C-Home)
 
 ### [HotspotBnB](https://github.com/unclehowell/datro/tree/net-installer/hbnb/)
 - [Intro - Coming Soon](https://github.com/unclehowell/datro/wiki/)
