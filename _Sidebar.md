@@ -1,4 +1,4 @@
-[[[datro_logo.webp|alt="DATRO Logo"|height=80px|width=210px]]](https://datro.xyz)
+[[[datro_logo.webp|alt="DATRO Logo"|height=70px|width=210px]]](https://datro.xyz)
 
 DATRO Wiki
 ===========
