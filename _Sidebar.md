@@ -1,7 +1,7 @@
 [[[datro_logo.webp|alt="DATRO Logo"|height=50px|width=210px]]](https://datro.xyz)
 
-DATRO Wiki
-===========
+Wiki
+======
 
 - [[Home]]
 - [Introduction](https://github.com/unclehowell/datro/wiki/)
