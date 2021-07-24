@@ -1,1 +1,0 @@
-Netflix is run within Kodi
