@@ -1,3 +1,4 @@
+
 ```
 disable_splash=1
 display_default_lcd=0
@@ -24,4 +25,5 @@ max_framebuffers=2
 
 [all]
 dtoverlay=vc4-fkms-v3d
+
 ```
